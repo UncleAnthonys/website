@@ -128,7 +128,7 @@
                 </a>
             </div>
             <p id="ig-hint">
-                Instagram blocks App Store links.<br>
+                This app blocks App Store links.<br>
                 <strong>Press and hold</strong> the App Store button, then tap <strong>Open Link</strong>.
             </p>
         </div>
@@ -142,7 +142,7 @@
     (function () {
         var ua = navigator.userAgent || '';
         if (!/iPhone/.test(ua)) return;
-        if (!/Instagram|FBAN|FBAV|FB_IAB|FBIOS/.test(ua)) return;
+        if (!/Instagram|FBAN|FBAV|FB_IAB|FBIOS|musical_ly|Bytedance|TikTok/.test(ua)) return;
         var hint = document.getElementById('ig-hint');
         if (hint) hint.style.display = 'block';
     })();
