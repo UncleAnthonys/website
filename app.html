@@ -55,7 +55,7 @@
         }
         .store-btn {
             display: flex;
-            align-items: center;
+            align-items: flex-end;
             justify-content: center;
             gap: 12px;
             padding: 16px 24px;
@@ -66,7 +66,7 @@
             transition: transform 0.12s ease, box-shadow 0.12s ease;
         }
         .store-btn:active { transform: scale(0.98); }
-        .store-btn .icon { font-size: 24px; line-height: 1; }
+        .store-btn .icon { font-size: 24px; line-height: 1; transform: translateY(1px); }
         .store-btn .sub {
             display: block;
             font-size: 11px;
@@ -90,8 +90,8 @@
         .google:hover { box-shadow: 0 6px 20px rgba(0,0,0,0.08); }
         #ig-hint {
             display: none;
-            margin: 18px auto 0;
-            max-width: 320px;
+            margin: 2px 0 0;
+            padding: 0 4px;
             font-size: 14px;
             color: #666;
             line-height: 1.5;
@@ -112,13 +112,6 @@
             <img class="logo" src="logo.png" alt="Little Lines">
             <p class="blurb">Turn your favourite memories into wonderful colouring pages, or make your child the star of their own personalised storybook.</p>
             <div class="buttons">
-                <a class="store-btn apple" href="https://apps.apple.com/us/app/little-lines-coloring-fun/id6760297729">
-                    <span class="icon">&#63743;</span>
-                    <span>
-                        <span class="sub">Download on the</span>
-                        <span class="main">App Store</span>
-                    </span>
-                </a>
                 <a class="store-btn google" href="https://play.google.com/store/apps/details?id=com.mycompany.uncleanthonys">
                     <span class="icon">&#9658;</span>
                     <span>
@@ -126,11 +119,18 @@
                         <span class="main">Google Play</span>
                     </span>
                 </a>
+                <a class="store-btn apple" href="https://apps.apple.com/us/app/little-lines-coloring-fun/id6760297729">
+                    <span class="icon">&#63743;</span>
+                    <span>
+                        <span class="sub">Download on the</span>
+                        <span class="main">App Store</span>
+                    </span>
+                </a>
+                <p id="ig-hint">
+                    <strong>Press and hold</strong> the App Store button,<br>
+                    then tap <strong>Open Link</strong>.
+                </p>
             </div>
-            <p id="ig-hint">
-                This app blocks App Store links.<br>
-                <strong>Press and hold</strong> the App Store button, then tap <strong>Open Link</strong>.
-            </p>
         </div>
     </div>
     <div class="footer">
@@ -149,4 +149,3 @@
     </script>
 </body>
 </html>
-
